@@ -1,0 +1,6 @@
+{
+  "name": "W.Code Akademiya",
+  "description": "Dasturlash, W.Code IDE, Kali Linux, treding, AI video studio, kiberxavfsizlik, Full-Stack deploy, start-up va admin boshqaruv platformasi.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
